@@ -1,0 +1,72 @@
+# SCT_ML_02 - Customer Segmentation using K-Means Clustering
+
+## Objective
+Create a K-Means clustering algorithm to group customers of a retail store based on their purchase history.
+
+## Dataset
+Mall Customer Dataset
+
+Dataset contains:
+- CustomerID
+- Gender
+- Age
+- Annual Income (k$)
+- Spending Score (1-100)
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- K-Means Clustering
+
+## Project Workflow
+1. Load the dataset
+2. Select important features:
+   - Annual Income
+   - Spending Score
+3. Scale data using StandardScaler
+4. Apply K-Means clustering
+5. Use Elbow Method to find optimal K
+6. Visualize customer segments
+7. Save clustered dataset
+
+## Output
+The program generates:
+- Customer Segmentation Graph
+- Elbow Method Graph
+- Average Income Graph
+- Average Spending Graph
+- Clustered CSV File
+
+Generated files:
+- customer_segments.png
+- customers_clustered.csv
+
+## How to Run
+Install libraries:
+
+```bash
+pip install pandas numpy matplotlib scikit-learn
+```
+
+Run project:
+
+```bash
+python model.py
+```
+
+Or:
+
+```bash
+python model.py --k 5
+```
+
+## Sample Output
+- Dataset shape: (200, 5)
+- Number of clusters: 5
+- Customer groups created successfully
+
+## Conclusion
+K-Means clustering successfully grouped customers into different segments based on income and spending behavior. This helps businesses understand customer categories and improve marketing strategies.
